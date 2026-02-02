@@ -1,9 +1,8 @@
 <h1 align="center">Hi 👋, I'm Emran Hasan</h1>
 <h3 align="center">A passionate backend developer from bangladesh</h3>
 <a href='https://github.com/emran-bu'><img src='https://github.com/Emran-Bu/emran-bu/blob/main/img/cover_github.png' alt='Emran Hasan' /></a>
-I’m a Software Developer who loves building scalable and user-friendly web applications. I’m passionate about learning and sharing knowledge openly with the community. I enjoy solving real-world problems and approach my work with a strategic, goal-oriented mindset, always keeping the end objective in focus.
 
-I take pride in delivering high-quality work and maintaining clear, effective communication.I mainly work with PHP, Laravel, Vue.js, and JavaScript, and I enjoy solving real-world problems with clean and efficient code.
+<p>I’m a Software Developer who loves building scalable and user-friendly web applications. I’m passionate about learning and sharing knowledge openly with the community. I enjoy solving real-world problems and approach my work with a strategic, goal-oriented mindset, always keeping the end objective in focus. I take pride in delivering high-quality work and maintaining clear, effective communication.I mainly work with PHP, Laravel, Vue.js, and JavaScript, and I enjoy solving real-world problems with clean and efficient code.</p>
 
 🔧 Tech Stack:
 - PHP, Laravel
